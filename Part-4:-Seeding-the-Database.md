@@ -19,7 +19,7 @@ The Author and AuthorID columns.
 
 4) How does the Entity Framework map key relationships? What are the Model object properties?
 
-The entity framework uses foreign keys to map key relationships between entities. 
+The entity framework uses foreign keys to map key relationships between entities. The Model object properties are Author and AuthorID.
 
 5) What problems are caused by Circular References?
 
