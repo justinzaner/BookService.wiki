@@ -4,6 +4,7 @@ The detail observable in the view model (self.detail = ko.observable()) manages 
 
 2) How does the code know whether or not to display details?
 The following code:
+
      <!-- ko if:detail() --> <!-- /ko -->
 
 3) When does the application load the book details? What action triggers the loading?
