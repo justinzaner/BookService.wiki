@@ -4,7 +4,7 @@ The ko.observable enables data-binding.
 
 2) What attribute creates a list of elements?
 
-A list is created in the view with the ul html tags, and foreach binding binds the data to that list by telling Knockout to loop through all of the contents of the books array and create a new <li> element for each book. 
+A list is created in the view with the unordered list html tags, and foreach binding binds the data to that list by telling Knockout to loop through all of the contents of the books array and create a new list element for each book. 
 
 3) What URL does the JavaScript use to load the data from the server? What method is called in your server code?
 
