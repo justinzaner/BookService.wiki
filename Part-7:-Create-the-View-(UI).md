@@ -1,6 +1,6 @@
 1) What attribute makes a one way data binding?
 
-The ko.observable enables data-binding.
+The data-bind attribute enables data-binding with ko.observable data.
 
 2) What attribute creates a list of elements?
 
