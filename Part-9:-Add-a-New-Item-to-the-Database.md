@@ -11,4 +11,12 @@ The self.newBook function creates a new object and sets its form elements as obs
      }
 2) How does that object get sent to the server?
 
+The object is sent to the server with an ajax helper function
+
+     ajaxHelper(booksUri, 'POST', book).done(function (item) {
+        self.books.push(item);
+     });
+
 3) What Http Verb is used to communicate with the server?
+
+POST is the Http Verb used to communicate with the server.
